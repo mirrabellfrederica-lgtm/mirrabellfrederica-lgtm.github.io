@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirrabell Hadiwijono Portfolio</title>
+<meta name="description" content="Mirrabell Frederica Hadiwijono, Mechanical Engineering student at the University of Toronto focused on CCUS, renewables and sustainable energy.">
+<meta property="og:title" content="Mirrabell Hadiwijono | Engineering Portfolio">
+<meta property="og:description" content="Mechanical Engineering, University of Toronto. CCUS, off-grid solar, Formula SAE and sustainability research.">
+<meta property="og:image" content="photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a personal site for energy recruiters, confident and calm, technical not cute
+   IDEA   an engineering drawing sheet: navy blueprint ground, fine section lines, a title block of credentials
+   PICTURE a section drawing of a CCUS wellbore (casing, cement sheath, rock) with her real load case, CO2 flowing down
+   COLOUR deep navy dominant, paper white support, coral accent for results and the crack
+   TYPE   Space Grotesk 600 display + Inter text
+   LAYOUT laptop: name + pitch + title block left, wellbore drawing right in one navy band; phone: name, drawing, credentials */
+:root{color-scheme:light dark;
+--navy:#0b1f45;--navy2:#13306a;--line:#5d7fc4;--paper:#f6f7fb;--coral:#ff5a4e;
+--bg:light-dark(#ffffff,#081733);--ink:light-dark(#0b1f45,#e8edf8);--soft:light-dark(#4a5a7a,#a9b6d3);
+--panel:light-dark(#f3f5fa,#0f2550);--rule:light-dark(#d9dfeb,#22406f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);font-weight:600}
+h3{font-size:22px;font-weight:600}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-bottom:1px solid #1f3d78}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:12px max(5vw,16px)}
+nav b{font-family:"Space Grotesk";font-weight:600;margin-right:auto}
+nav a{text-decoration:none;opacity:.85;font-size:15px;padding:6px 0}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.hero{background:var(--navy);color:#fff;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:32px 32px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,80px);font-weight:700}
+.lede{font-size:18px;color:#d4ddf2;max-width:34em;margin:18px 0 22px}
+.seek{display:inline-flex;align-items:center;gap:10px;background:#ffffff14;border:1px solid #ffffff30;border-radius:999px;padding:8px 16px;font-size:15px}
+.seek i{width:9px;height:9px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px #ff5a4e33}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.p{background:var(--coral);color:#fff}.btn.s{border:1px solid #ffffff55;color:#fff}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.cswa{display:flex;gap:14px;align-items:center;margin-top:28px;background:#ffffff;color:var(--navy);border-radius:10px;padding:14px 16px;border-left:6px solid var(--coral)}
+.cswa svg{width:40px;height:40px;flex:none}
+.cswa strong{display:block;font-family:"Space Grotesk";font-size:clamp(17px,2vw,20px);line-height:1.2}
+.cswa span{font-size:13px;color:#3d4d70}
+.sk2{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.sk2 span{font-size:13px;border:1px solid var(--rule);border-radius:999px;padding:3px 10px;color:var(--soft)}
+.card time{display:block;font-size:13px;color:var(--soft);margin-top:10px}
+.tl li span b{color:var(--ink)}
+.bottom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.bottom{grid-template-columns:minmax(0,1fr)}}
+.tb{margin-top:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid #ffffff40;border-radius:6px;overflow:hidden}
+.tb div{padding:12px 14px;border-right:1px solid #ffffff40}
+.tb div:last-child{border-right:0}
+.tb small{display:block;color:#9fb3dd;font-size:13px}
+.tb strong{display:block;font-family:"Space Grotesk";font-size:17px;font-weight:600;line-height:1.2;margin:2px 0}
+.tb span{font-size:13px;color:#c8d3ec}
+.me{margin:0;justify-self:center;width:min(100%,420px);background:#fff;padding:10px 10px 0;border-radius:12px;box-shadow:0 0 0 1px #ffffff30}
+.me img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:6px}
+.me figcaption{color:var(--navy);font-size:13px;padding:8px 4px 10px}
+.art.pair{aspect-ratio:auto;background:var(--navy);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px;padding:8px;place-items:stretch;align-self:start}
+.art.pair figure{margin:0;background:#fff;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.art.pair img{display:block;width:100%;height:auto;flex:1;min-height:0;object-fit:contain;background:#fff}
+.art.pair figcaption{font-size:13px;color:#3d4d70;padding:6px 10px}
+@media(max-width:600px){.art.pair{grid-template-columns:minmax(0,1fr)}}
+.art.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.art.pair .wide{grid-column:1/-1}
+.art.even img{aspect-ratio:3/4;object-fit:cover}
+.art.even .wide img{aspect-ratio:3/2}
+.art.even figure:first-child img{object-fit:contain;background:#fff}
+.art.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.art.three{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.art.three figure:first-child{grid-column:1/-1}
+.art.three img{object-fit:contain;background:#fff;aspect-ratio:4/3;padding:6px}
+.deep.one{grid-template-columns:minmax(0,1fr)}
+.flow h4{font-family:"Space Grotesk";font-size:17px;margin:0 0 10px}
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;counter-reset:s}
+.flow li{position:relative;background:var(--bg);border:1px solid var(--rule);border-top:3px solid var(--navy2);border-radius:8px;padding:10px 10px 12px;font-size:13px;line-height:1.4}
+.flow li:last-child{border-top-color:var(--coral)}
+.flow li b{display:block;font-size:14px;margin-bottom:4px}
+.flow li span{color:var(--soft)}
+.flow li:not(:last-child)::after{content:"→";position:absolute;right:-9px;top:10px;color:var(--soft);font-size:14px;background:var(--panel);line-height:1}
+@media(max-width:980px){.flow ol{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.flow ol{grid-template-columns:minmax(0,1fr)}.flow li::after{display:none}}
+.logo{width:44px;height:44px;border-radius:10px;object-fit:contain;background:#fff;border:1px solid var(--rule);flex:none}
+.tl .lg{display:flex;gap:12px;align-items:flex-start}
+.art.col{grid-template-columns:minmax(0,1fr)}
+.deep{order:3;grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,36px);background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:clamp(16px,2.5vw,28px)}
+.deep h3{font-size:20px}
+.note{margin:6px 0 10px;font-size:14px;color:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-bottom:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.bars{position:relative;height:240px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border-bottom:2px solid var(--ink);margin-top:26px;padding:0 4px}
+.grp{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:4px;height:100%}
+.grp em{position:absolute;bottom:-26px;font-style:normal;font-size:13px;color:var(--soft)}
+.bar{position:relative;width:min(22%,30px);border-radius:3px 3px 0 0}
+.bar b{position:absolute;top:-19px;left:50%;transform:translateX(-50%);font-size:13px;font-weight:600}
+.api{position:absolute;left:0;right:0;border-top:2px dashed var(--coral);z-index:1;pointer-events:none}
+.legend .dash{background:none;border-top:2px dashed var(--coral);height:0;width:16px;vertical-align:3px}
+.api span{position:absolute;right:0;top:2px;font-size:13px;color:var(--coral);background:var(--panel);padding:0 4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin-top:40px}
+.stats span{border-left:3px solid var(--coral);padding:4px 10px;font-size:13px;color:var(--soft)}
+.stats b{display:block;font-family:"Space Grotesk";font-size:18px;color:var(--ink);white-space:nowrap}
+.sem{margin:0;background:#fff;border-radius:8px;overflow:hidden;align-self:start}
+.sem img{display:block;width:100%;height:auto}
+.sem figcaption{font-size:13px;color:#3d4d70;padding:10px 12px}
+@media(max-width:860px){.deep{grid-template-columns:minmax(0,1fr)}}
+.art.draw{padding:0;border:0;border-radius:10px}
+.art.draw svg{height:100%}
+.draw{background:#0e2654;border:1px solid #ffffff30;border-radius:8px;padding:10px}
+.draw svg{display:block;width:100%;height:auto}
+.draw p{margin:6px 6px 2px;font-size:13px;color:#9fb3dd}
+.draw text{font-family:Inter,sans-serif;font-size:14px;fill:#e8edf8;paint-order:stroke;stroke:#0e2654;stroke-width:4px}
+.draw .hot{fill:var(--coral)}
+@media(prefers-reduced-motion:no-preference){.co2{animation:fall 2.6s linear infinite}}
+@keyframes fall{from{transform:translateY(-60px)}to{transform:translateY(60px)}}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:end;margin-bottom:28px}
+.head p{margin:0;color:var(--soft);max-width:36em}
+.proj{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding-block:32px;border-top:1px solid var(--rule)}
+.proj:nth-child(even) .art{order:2}
+.art{background:var(--navy);border-radius:10px;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
+.art svg{width:100%;height:100%}
+.tag{font-size:14px;color:var(--soft);margin:0 0 6px}
+.proj h3{font-size:clamp(22px,2.4vw,28px)}
+.role{font-weight:600;margin:10px 0 4px}
+.proj ul{margin:8px 0 0;padding-left:20px}
+.proj li{margin:4px 0}
+.res{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.res span{background:var(--panel);border-left:3px solid var(--coral);padding:8px 12px;font-size:14px;border-radius:0 6px 6px 0}
+.res b{font-family:"Space Grotesk";font-size:18px;display:block}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:18px}
+.card h3{font-size:18px;margin:4px 0 8px}
+.card p{margin:0;font-size:15px;color:var(--soft)}
+.card .tag{margin:0}
+.alt{background:var(--panel)}
+.xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--rule)}
+.tl time{font-size:14px;color:var(--soft);white-space:nowrap}
+.tl strong{display:block}
+.tl span{color:var(--soft);font-size:15px}
+.tl .key strong::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-left:8px;vertical-align:middle}
+.sk{display:grid;gap:14px}
+.sk div{border-top:1px solid var(--rule);padding-top:12px}
+.sk h3{font-size:16px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:4px 12px;font-size:14px}
+.chips .k{border-color:var(--coral)}
+footer{background:var(--navy);color:#fff}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end}
+footer p{color:#c8d3ec;margin:12px 0 0;max-width:32em}
+.contact{display:grid;gap:8px;font-size:15px}
+.contact a{overflow-wrap:anywhere}
+.fine{margin-top:36px;font-size:13px;color:#8fa3cf}
+@media(max-width:860px){.hero .wrap,.xp,footer .wrap{grid-template-columns:minmax(0,1fr)}.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-child(even) .art{order:0}}
+@media(max-width:600px){nav a.hide{display:none}.tb{grid-template-columns:minmax(0,1fr)}.tb div{border-right:0;border-bottom:1px solid #ffffff40}.tb div:last-child{border-bottom:0}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}.hero .wrap>.me{order:-1;width:min(70%,300px)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Mirrabell Hadiwijono</b><a href="#work">Work</a><a href="#experience">Experience</a><a class="hide" href="#research">Research</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <h1>Mirrabell Frederica Hadiwijono</h1>
+   <p class="lede">Mechanical Engineering student at the University of Toronto, focused on the energy sector: CCUS, oil and gas, and renewables. I contribute to the UT27 Formula SAE car at UTFR, and I care about engineering that creates real community impact.</p>
+   <span class="seek"><i></i>Seeking a Summer 2027 engineering internship</span>
+   <div class="cta"><a class="btn p" href="#work">See my projects</a><a class="btn s" href="https://www.linkedin.com/in/mirrabellfrederica">LinkedIn</a></div>
+   <div class="cswa"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#ff5a4e"/><path d="M12 20.5l5.5 5.5L28.5 14" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Certified SOLIDWORKS Associate (CSWA)</strong><span>Dassault Systèmes · Nov 2026 · Credential ID C-NUZ6Q5XSBC</span></div></div>
+   <div class="tb">
+    <div><small>Design team</small><strong>UTFR</strong><span>Suspension &amp; Drivetrain, UT27</span></div>
+    <div><small>Leadership</small><strong>SEA</strong><span>Co-VP Conference, UofT</span></div>
+    <div><small>Leadership</small><strong>EWB</strong><span>Technical Projects Director, UofT</span></div>
+   </div>
+  </div>
+  <figure class="me"><img src="photo.jpg" alt="Portrait of Mirrabell Frederica Hadiwijono" width="900" height="1125"><figcaption>Mechanical Engineering · University of Toronto</figcaption></figure>
+ </div>
+</header>
+
+<main>
+<section id="work" class="band">
+ <div class="wrap">
+  <div class="head"><h2>Selected work</h2><p>Four projects where I owned the engineering. Each one lists my role and what came out of it.</p></div>
+  <div id="projects"></div>
+ </div>
+</section>
+
+<section id="experience" class="band alt">
+ <div class="wrap xp">
+  <div>
+   <h2 style="margin-bottom:20px">Experience and leadership</h2>
+   <ul class="tl" id="tl"></ul>
+  </div>
+  <div id="skills">
+   <h2 style="margin-bottom:20px">Skills and honours</h2>
+   <div class="sk" id="sk"></div>
+  </div>
+ </div>
+</section>
+
+<section id="research" class="band">
+ <div class="wrap">
+  <div class="head"><h2>Other research projects</h2><p>Research that earned <b>4 international gold medals and 1 silver medal</b> in scientific research competitions, plus hands-on shop work.</p></div>
+  <div class="more" id="more"></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap bottom">
+  <div>
+   <h2 style="margin-bottom:20px">Work experience</h2>
+   <ul class="tl"><li><time>May–Aug 2026</time><div class="lg"><img class="logo" src="logo-mie.png" alt="U of T Engineering MIE logo" width="160" height="160"><div><strong>Undergraduate Research Intern</strong><span>Department of Mechanical &amp; Industrial Engineering, University of Toronto · CADIPT Lab</span></div></div></li><li><time>Jul 2026–now</time><div class="lg"><img class="logo" src="logo-kumon.png" alt="Kumon logo" width="148" height="148"><div><strong>Math Assistant Instructor</strong><span>Kumon Canada · Part-time, Toronto</span></div></div></li></ul>
+  </div>
+  <div>
+   <h2 style="margin-bottom:20px">Community</h2>
+   <ul class="tl"><li><time>Community</time><div><strong>Co-founder</strong><span>Korumi Project</span></div></li><li><time>Apr–Oct 2023</time><div><strong>MC &amp; Content Creator</strong><span>Global Youth Conference on SDGs</span></div></li></ul>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer id="contact" class="band">
+ <div class="wrap">
+  <div>
+   <h2>Let's talk engineering</h2>
+   <p>I'm looking for a Summer 2027 internship in oil and gas, CCUS or renewable energy, in Canada or Indonesia, and I'm also open to any mechanical engineering role.</p>
+  </div>
+  <div class="contact">
+   <a href="mailto:mirrabell.hadiwijono@mail.utoronto.ca">mirrabell.hadiwijono@mail.utoronto.ca</a>
+   <a href="https://www.linkedin.com/in/mirrabellfrederica">linkedin.com/in/mirrabellfrederica</a>
+   <span>Toronto, Ontario · English, Indonesian</span>
+  </div>
+ </div>
+ <div class="wrap fine">Mirrabell Frederica Hadiwijono · BASc Mechanical Engineering, University of Toronto, 2025–2029 · Indonesia Maju (Garuda) Scholar</div>
+</footer>
+
+<script>
+{
+const art={
+gear:`<figure><img src="gc-design.jpg" alt="Detailed CAD of the UT27 gear carrier with drivetrain gears" width="624" height="399"><figcaption>Detailed design with gears</figcaption></figure><figure><img src="gc-spaceclaim.jpg" alt="Space-claim model of the UT27 gear carrier envelope" width="544" height="442"><figcaption>Space-claim model</figcaption></figure>`,
+
+seal:`<figure><img src="cs-thermal.jpg" alt="ANSYS steady-state thermal result of the cement sheath, 35 to 120 °C" width="942" height="420"><figcaption>ANSYS steady-state thermal, 35–120 °C</figcaption></figure><figure><img src="cs-deform.jpg" alt="ANSYS static structural total deformation of the cement sheath, max 0.118 mm" width="863" height="420"><figcaption>ANSYS static structural, max deformation 0.118 mm</figcaption></figure>`,
+
+solar:`<figure><img src="aq-cad.jpg" alt="SolidWorks model of the AQUASWEEP control and pump housing" width="749" height="783"><figcaption>SolidWorks system layout</figcaption></figure><figure><img src="aq-proto.jpg" alt="AQUASWEEP working prototype on display at Pertamuda Seed and Scale" width="700" height="933"><figcaption>Working prototype on display</figcaption></figure><figure class="wide"><img src="aq-award.jpg" alt="Top 3 Pertamuda Energy Founder award ceremony, Energy Future subcategory" width="1200" height="800"><figcaption>Top 3 Pertamuda Energy Founder, Energy Future subcategory</figcaption></figure>`,
+
+lab:`<figure><img src="cd-amp.png" alt="Original thermophotonic amplitude image of a sample" width="160" height="135"><figcaption>Amplitude, original</figcaption></figure><figure><img src="cd-regions.png" alt="Amplitude map with separated regions" width="160" height="114"><figcaption>Amplitude, separated regions</figcaption></figure><figure><img src="cd-seg.png" alt="Machine-learning segmentation on the phase image" width="160" height="103"><figcaption>ML segmentation on phase</figcaption></figure>`
+};
+const CS={days:['7 days','14 days','28 days'],mix:[['T0 OPC control','#9aa6bf'],['T1 50:50','var(--coral)'],['T2 70:30','#2f4f8f'],['T3 30:70','#7d93c4']],v:[[16,20,18,17],[24,29,27,25],[30,35,33,32]],max:40,api:14};
+const sealx=`<div class="deep"><div class="chart"><h3>Every mix beats API Class G; T1 leads at 35 MPa</h3><p class="note">Compressive strength (MPa) by curing age, n ≥ 3 per mix</p><div class="legend">${CS.mix.map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}<span><i class="dash"></i>API Class G min ≈14</span></div><div class="bars"><div class="api" style="bottom:${CS.api/CS.max*100}%"></div>${CS.v.map((g,i)=>`<div class="grp">${g.map((v,j)=>`<div class="bar" style="height:${v/CS.max*100}%;background:${CS.mix[j][1]}"><b>${v}</b></div>`).join('')}<em>${CS.days[i]}</em></div>`).join('')}</div><div class="stats"><span><b>13% → 8%</b>porosity at 28 days, OPC vs T1</span><span><b>5.5% → 3.0%</b>water absorption, OPC vs T1</span><span><b>10 × 10⁻⁶/°C</b>CTE unchanged across all mixes</span></div></div><figure class="sem"><img src="cs-sem.jpg" alt="SEM micrographs of four cement mixes before and after 28-day healing" width="1400" height="933"><figcaption>SEM before and after 28-day water immersion: CaCO₃ and C–S–H products bridge the cracks in the ESP:RHA mixes, while the OPC control shows only partial filling.</figcaption></figure></div>`;
+const F=(t,steps)=>`<div class="flow"><h4>${t}</h4><ol>${steps.map(([h,d])=>`<li><b>${h}</b><span>${d}</span></li>`).join('')}</ol></div>`;
+const cadx=`<div class="deep one"><div><h3>From raw thermal images to a labelled tooth map</h3><p class="note">Two-stage segmentation pipeline in Python, CADIPT Lab</p></div>${F('Step 1 · Initial classification (pseudo-labels)',[['Input','Original and KAN amplitude & phase, tooth mask'],['Normalize','Amplitude to 0–1, phase normalized and inverted, background removed'],['Combined score','Score = 0.6A + 0.4P'],['Spatial weighting','Enamel/lesion zone ×1.15, healthy ×0.85'],['Fixed thresholds','q75 and q93 from before-KAN, reused after KAN'],['Pseudo-labels','Background, root, demineralized, strong demineralized']])}${F('Step 2 · Random forest segmentation',[['Input','Pseudo-labels, normalized amplitude & phase, mask'],['17 features / pixel','Amplitude, phase, local mean/std 3×3 & 7×7, gradients, x–y, mask flag'],['Train','300 trees, max depth 18, on the pseudo-labels'],['Predict','Every pixel re-evaluated from learned patterns'],['Post-process','Background masked, 3×3 median filter'],['Output','Healthy, demineralized, strong demineralized']])}</div>`;
+const P=[
+{a:'gear',t:'Formula SAE · University of Toronto Formula Racing',h:'UT27 Formula SAE: gear carrier and suspension uprights',r:'Suspension & Mechanical (Drivetrain) subteams',p:'The gear carrier holds the drivetrain gears in alignment inside a tight envelope set by the suspension and chassis. I own its design for the 2027 car and also work on the suspension uprights.',b:['Completed the space-claim model reserving the gear carrier envelope in the UT27 assembly in CATIA / 3DEXPERIENCE','Comparing carrier configurations on manufacturability, stiffness, weight and ease of assembly with drivetrain and suspension teammates','Ran bolt calculations to size and check the fasteners holding the gear carrier assembly together','Modelled and modified suspension components, including the uprights, in SolidWorks and checked chassis fit in cross-team design reviews'],res:[['Space claim','done, in UT27 assembly'],['Final design','in progress']],k:['CATIA / 3DEXPERIENCE','SolidWorks','Space claim','Bolted joint calculations','Design for manufacturing','Design reviews']},
+{a:'seal',t:'CCUS · National finalist, PETROLIDA 2026 (SPE ITS)',h:'Carbon-Seal: self-healing cement for CCUS wellbores',r:'Thermo-structural analysis lead',p:'Carbon capture and storage only works if CO₂ stays underground. Microcracks in the cement sheath around the casing are a main leak path, so we co-developed a self-healing cement made from waste-derived material.',b:['Used an ANSYS thermo-structural model of the cement sheath under downhole conditions: 35–120 °C, 20 MPa injection pressure, 30 MPa confining stress','Identified from the results where cracking initiates in the sheath','Correlated the simulated crack zones with healing seen under microscopy, linking FEA to lab results','Compared four waste-derived ESP:RHA formulations against an OPC control on strength, porosity and thermal properties'],res:[['35 MPa','best mix at 28 days, +17% vs OPC'],['2.5×','API Class G minimum (≈14 MPa)'],['Top 10','national finalist, PETROLIDA 2026']],x:1,k:['ANSYS Mechanical','Steady-state thermal','Static structural FEA','Wellbore stability','SEM interpretation','Technical writing']},
+{a:'solar',t:'Renewables · Pertamuda Seed & Scale 2026, PT Pertamina',h:'AQUASWEEP: off-grid solar sludge siphoning',r:'Co-founder & team lead',p:'Shrimp farmers in Indonesia siphon pond sludge by hand every day. AQUASWEEP electrifies that task with a stand-alone solar system built for rural ponds.',b:['Engineered a sensorless trial-open control strategy that removes the in-pond sludge sensor','Cut hardware and power needs so the system can run on stand-alone solar','Modelled the system layout in SolidWorks and built a working prototype for the Pertamuda showcase','Pitched to Pertamina judges in the Energy Future subcategory'],res:[['Top 3','Energy Founder, Pertamuda Seed & Scale 2026'],['IDR 50M','seed funding secured']],k:['SolidWorks','Prototyping','Off-grid solar design','Control strategy','Power budgeting','Pitching','Team leadership']},
+{a:'lab',t:'Research · CADIPT, UofT MIE · May–Aug 2026',h:'Thermophotonic imaging data and ML classification',r:'Undergraduate research assistant, Center for Advanced Diffusion-Wave and Photoacoustic Technologies (CADIPT), supervised by Prof. Andreas Mandelis',p:'Thermophotonic lock-in imaging reads how tooth tissue responds to modulated light and heat, which can reveal early demineralization. I worked on the data side: turning raw amplitude and phase images into labelled maps of healthy and demineralized regions.',b:['Processed imaging data in Python: normalization, tooth-mask background removal, phase and amplitude extraction','Helped build a two-stage pipeline: rule-based pseudo-labels from a weighted amplitude–phase score, then a random forest that segments every pixel','Applied the same fixed thresholds before and after KAN processing to compare imaging effectiveness across datasets','Worked with graduate researchers to refine imaging and signal-processing protocols'],res:[['17','features per pixel'],['300-tree','random forest, depth 18'],['4','output classes']],x:2,k:['Python','Image segmentation','Lock-in phase & amplitude','Signal processing','Machine learning','Data analysis']}
+];
+document.getElementById('projects').innerHTML=P.map(x=>`<article class="proj"><div class="art${x.a==='gear'?' pair col':''}${x.a==='seal'?' pair col':''}${x.a==='solar'?' pair even':''}${x.a==='lab'?' pair three':''}">${art[x.a]}</div><div><p class="tag">${x.t}</p><h3>${x.h}</h3><p class="role">${x.r}</p><p style="margin:6px 0 0">${x.p}</p><ul>${x.b.map(b=>`<li>${b}</li>`).join('')}</ul><div class="res">${x.res.map(([v,l])=>`<span><b>${v}</b>${l}</span>`).join('')}</div><div class="sk2">${x.k.map(s=>`<span>${s}</span>`).join('')}</div></div>${x.x===1?sealx:x.x===2?cadx:''}</article>`).join('');
+const M=[
+['Gold Medal & Semi Grand Award, ISIF 2024','Biofuel pellets from diaper waste and rice husk','Led the group and ran lab tests on pellet quality, calorific value and environmental impact.','Nov 2024'],
+['Gold Medal, IYIA 2024','Biosorbent filter cartridge','Shrimp-shell and rice-husk filter that removes toxic metals from laundry wastewater, tested in my local community.','Aug 2024'],
+['Most Sustainable Research Project, HKUST 2024','Deep Green: AI to detect greenwashing','Designed the workflow and lab-tested a prototype that flags corporate greenwashing with 93% accuracy.','Jul 2024'],
+['George Brown College · Grade 10/10','Compressed-air pneumatic engine','Milled, drilled and fitted a working engine from technical drawings, with dimensional checks throughout.','Mar 2026']
+];
+document.getElementById('more').innerHTML=M.map(([t,h,p,d])=>`<div class="card"><p class="tag">${t}</p><h3>${h}</h3><p>${p}</p><time>${d}</time></div>`).join('');
+const T=[
+['2025–now','Suspension & Drivetrain Team Member','University of Toronto Formula Racing, UT27','utfr'],
+['2026–now','Co-VP Conference','Sustainable Engineers Association, UofT','sea'],
+['May 2026–now','Technical Projects Director','Engineers Without Borders UofT · leads 3 community engineering projects','ewb'],
+['May–Aug 2026','Undergraduate Research Assistant','CADIPT Lab, UofT MIE','mie'],
+['Nov 2026','Top 3 Energy Founder','Pertamuda Seed & Scale 2026, Pertamina · AQUASWEEP','pertamuda'],
+['Apr 2026','National Finalist','PETROLIDA 2026, SPE ITS · Carbon-Seal','petrolida']
+];
+document.getElementById('tl').innerHTML=T.map(([d,r,o,l])=>`<li><time>${d}</time><div class="lg"><img class="logo" src="logo-${l}.png" alt="" width="160" height="160"><div><strong>${r}</strong><span>${o}</span></div></div></li>`).join('');
+const S=[
+['CAD and analysis',['CSWA certified','SolidWorks','CATIA / 3DEXPERIENCE','ANSYS FEA','Thermo-structural analysis','Wellbore stability'],2],
+['Code and data',['Python','Machine learning','MATLAB','Simulink','Excel'],0],
+['Build',['Milling','Drilling','Arduino','Sensor integration'],0],
+['Honours',['Indonesia Maju (Garuda) Scholarship','AFS Global STEM Innovators, 1 of 75 from 1,149'],1]
+];
+document.getElementById('sk').innerHTML=S.map(([h,c,k])=>`<div><h3>${h}</h3><div class="chips">${c.map((x,i)=>`<span class="${i<k?'k':''}">${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
