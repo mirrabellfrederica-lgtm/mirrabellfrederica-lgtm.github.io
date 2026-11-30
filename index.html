@@ -4,10 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mirrabell Hadiwijono Portfolio</title>
-<meta name="description" content="Mirrabell Frederica Hadiwijono, Mechanical Engineering student at the University of Toronto focused on CCUS, renewables and sustainable energy.">
-<meta property="og:title" content="Mirrabell Hadiwijono | Engineering Portfolio">
-<meta property="og:description" content="Mechanical Engineering, University of Toronto. CCUS, off-grid solar, Formula SAE and sustainability research.">
-<meta property="og:image" content="photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -72,15 +68,17 @@ nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 .art.pair img{display:block;width:100%;height:auto;flex:1;min-height:0;object-fit:contain;background:#fff}
 .art.pair figcaption{font-size:13px;color:#3d4d70;padding:6px 10px}
 @media(max-width:600px){.art.pair{grid-template-columns:minmax(0,1fr)}}
-.art.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.art.even{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.art.even figure:first-child img{aspect-ratio:auto;height:100%}
 .art.pair .wide{grid-column:1/-1}
 .art.even img{aspect-ratio:3/4;object-fit:cover}
 .art.even .wide img{aspect-ratio:3/2}
 .art.even figure:first-child img{object-fit:contain;background:#fff}
 .art.three{grid-template-columns:repeat(3,minmax(0,1fr))}
-.art.three{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.art.three figure:first-child{grid-column:1/-1}
-.art.three img{object-fit:contain;background:#fff;aspect-ratio:4/3;padding:6px}
+.art.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.art.three figure:not(.wide) img{object-fit:contain;background:#fff;aspect-ratio:4/3;padding:4px}
+.art.three .wide img{background:#fff;padding:4px}
+@media(max-width:600px){.art.three{grid-template-columns:minmax(0,1fr)}}
 .deep.one{grid-template-columns:minmax(0,1fr)}
 .flow h4{font-family:"Space Grotesk";font-size:17px;margin:0 0 10px}
 .flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;counter-reset:s}
@@ -93,6 +91,9 @@ nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 @media(max-width:600px){.flow ol{grid-template-columns:minmax(0,1fr)}.flow li::after{display:none}}
 .logo{width:44px;height:44px;border-radius:10px;object-fit:contain;background:#fff;border:1px solid var(--rule);flex:none}
 .tl .lg{display:flex;gap:12px;align-items:flex-start}
+.art.quad{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.art.quad figure:not(.wide) img{aspect-ratio:4/3;object-fit:contain}
+.art.pair .fea img{background:#3b3d40}
 .art.col{grid-template-columns:minmax(0,1fr)}
 .deep{order:3;grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,36px);background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:clamp(16px,2.5vw,28px)}
 .deep h3{font-size:20px}
@@ -134,14 +135,44 @@ nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 .role{font-weight:600;margin:10px 0 4px}
 .proj ul{margin:8px 0 0;padding-left:20px}
 .proj li{margin:4px 0}
+.hw{list-style:none;margin:14px 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.hw li{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--navy2);border-radius:6px;padding:8px 10px;font-size:14px;line-height:1.4}
+.hw b{display:block;font-family:"Space Grotesk";font-size:15px}
+.hw span{color:var(--soft)}
+@media(max-width:600px){.hw{grid-template-columns:minmax(0,1fr)}}
 .res{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .res span{background:var(--panel);border-left:3px solid var(--coral);padding:8px 12px;font-size:14px;border-radius:0 6px 6px 0}
 .res b{font-family:"Space Grotesk";font-size:18px;display:block}
 .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
-.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:18px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:18px;overflow:hidden}
 .card h3{font-size:18px;margin:4px 0 8px}
 .card p{margin:0;font-size:15px;color:var(--soft)}
 .card .tag{margin:0}
+.card .phs{display:grid;gap:3px;margin:-18px -18px 14px;aspect-ratio:4/3;background:#fff}
+.card .phs.n2{aspect-ratio:auto}
+.card .phs.n2 img:first-child{height:auto;aspect-ratio:900/567}
+.card .phs.n2 img:last-child{aspect-ratio:16/7}
+.card .phs img{display:block;width:100%;height:100%;min-height:0}
+.card .medal{background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:20px 22px;gap:2px}
+.card .medal b{font-family:"Space Grotesk";font-size:44px;line-height:1;color:var(--coral)}
+.card .medal span{font-size:15px;color:#c8d3ec}
+.pq{margin:0;max-width:34em;border-left:4px solid var(--coral);padding:4px 0 4px 18px}
+.pq p{margin:0;font-family:"Space Grotesk";font-size:clamp(18px,2vw,22px);line-height:1.35;color:var(--ink)}
+.pq cite{display:block;margin-top:8px;font-style:normal;font-size:14px;color:var(--soft)}
+.feat{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,3vw,40px);align-items:start;padding-top:28px;border-top:1px solid var(--rule)}
+.feat.rev{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);margin-top:36px}
+.feat .pics{display:grid;gap:12px}
+.feat .pics figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+@media(max-width:860px){.feat.rev{grid-template-columns:minmax(0,1fr)}.feat.rev .pics{order:-1}}
+.feat figure{margin:0}
+.feat .web{margin-top:20px}
+.feat .web figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.feat figure img{display:block;width:100%;height:auto;border-radius:10px}
+.feat h3{font-size:clamp(22px,2.4vw,28px)}
+.feat ul{margin:12px 0 0;padding-left:20px}
+.feat li{margin:6px 0}
+.logo.big{width:64px;height:64px;border-radius:50%}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.feat figure{max-width:420px}}
 .alt{background:var(--panel)}
 .xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
 .tl{list-style:none;margin:0;padding:0}
@@ -157,17 +188,22 @@ nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 .chips span{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:4px 12px;font-size:14px}
 .chips .k{border-color:var(--coral)}
 footer{background:var(--navy);color:#fff}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end}
+footer .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center}
+.site{margin:0}
+.site img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+.site figcaption{font-size:13px;color:#9fb3dd;margin-top:8px}
+footer .contact{margin-top:24px}
+footer .fine{display:block}
 footer p{color:#c8d3ec;margin:12px 0 0;max-width:32em}
 .contact{display:grid;gap:8px;font-size:15px}
 .contact a{overflow-wrap:anywhere}
 .fine{margin-top:36px;font-size:13px;color:#8fa3cf}
-@media(max-width:860px){.hero .wrap,.xp,footer .wrap{grid-template-columns:minmax(0,1fr)}.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-child(even) .art{order:0}}
+@media(max-width:860px){.hero .wrap,.xp,footer .wrap{grid-template-columns:minmax(0,1fr)}.site{max-width:360px}.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-child(even) .art{order:0}}
 @media(max-width:600px){nav a.hide{display:none}.tb{grid-template-columns:minmax(0,1fr)}.tb div{border-right:0;border-bottom:1px solid #ffffff40}.tb div:last-child{border-bottom:0}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}.hero .wrap>.me{order:-1;width:min(70%,300px)}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Mirrabell Hadiwijono</b><a href="#work">Work</a><a href="#experience">Experience</a><a class="hide" href="#research">Research</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b>Mirrabell Hadiwijono</b><a href="#work">Work</a><a href="#experience">Experience</a><a class="hide" href="#research">Research</a><a class="hide" href="#community">Community</a><a href="#contact">Contact</a></div></nav>
 
 <header class="hero band">
  <div class="wrap">
@@ -216,29 +252,58 @@ footer p{color:#c8d3ec;margin:12px 0 0;max-width:32em}
 </section>
 
 <section class="band alt">
- <div class="wrap bottom">
-  <div>
-   <h2 style="margin-bottom:20px">Work experience</h2>
-   <ul class="tl"><li><time>May–Aug 2026</time><div class="lg"><img class="logo" src="logo-mie.png" alt="U of T Engineering MIE logo" width="160" height="160"><div><strong>Undergraduate Research Intern</strong><span>Department of Mechanical &amp; Industrial Engineering, University of Toronto · CADIPT Lab</span></div></div></li><li><time>Jul 2026–now</time><div class="lg"><img class="logo" src="logo-kumon.png" alt="Kumon logo" width="148" height="148"><div><strong>Math Assistant Instructor</strong><span>Kumon Canada · Part-time, Toronto</span></div></div></li></ul>
-  </div>
-  <div>
-   <h2 style="margin-bottom:20px">Community</h2>
-   <ul class="tl"><li><time>Community</time><div><strong>Co-founder</strong><span>Korumi Project</span></div></li><li><time>Apr–Oct 2023</time><div><strong>MC &amp; Content Creator</strong><span>Global Youth Conference on SDGs</span></div></li></ul>
-  </div>
+ <div class="wrap">
+  <h2 style="margin-bottom:20px">Work experience</h2>
+  <ul class="tl wx"><li><time>May–Aug 2026</time><div class="lg"><img class="logo" src="logo-mie.png" alt="U of T Engineering MIE logo" width="160" height="160"><div><strong>Undergraduate Research Intern</strong><span>Department of Mechanical &amp; Industrial Engineering, University of Toronto · CADIPT Lab</span></div></div></li><li><time>Jul 2026–now</time><div class="lg"><img class="logo" src="logo-kumon.png" alt="Kumon logo" width="148" height="148"><div><strong>Math Assistant Instructor</strong><span>Kumon Canada · Part-time, Toronto</span></div></div></li></ul>
+ </div>
+</section>
+
+<section id="community" class="band">
+ <div class="wrap">
+  <div class="head"><h2>Community</h2><blockquote class="pq"><p>I've received a lot of support along the way, and I want to open those same doors for others.</p><cite>Mirrabell</cite></blockquote></div>
+  <article class="feat">
+   <figure><img src="mp-poster.jpg" alt="Poster for The Multiplier Project Cohort 01 public session on Indonesia's energy transition pathways" width="800" height="1000" loading="lazy"></figure>
+   <div>
+    <div class="lg"><img class="logo big" src="logo-multiplier.png" alt="The Multiplier Project logo" width="160" height="160"><div><p class="tag">2026–now</p><h3>The Multiplier Project</h3><p class="role" style="margin:2px 0 0">Founder &amp; Director of Curriculum</p></div></div>
+    <p>Founded The Multiplier Project, a mentorship initiative connecting young Indonesian women with globally experienced Indonesian professionals to explore pathways in energy transition and sustainability.</p>
+    <ul>
+     <li>Design the cohort curriculum, from international education and career building to lessons learned in the field</li>
+     <li>Ran the Cohort 01 public session, <b>Exploring Indonesia's Energy Transition Pathways</b> (3 Oct 2026), with speakers in renewable fuels (ACT) and carbon capture and storage (ICCSC)</li>
+    </ul>
+    <figure class="web"><img src="mp-webinar.jpg" alt="The Multiplier Project Cohort 01 session on Zoom with mentors and mentees" width="1200" height="473" loading="lazy"><figcaption>Cohort 01 session on Zoom with mentors and mentees</figcaption></figure>
+   </div>
+  </article>
+  <article class="feat rev">
+   <div>
+    <p class="tag">Social initiative · Denpasar, Bali</p>
+    <h3>Korumi Project</h3>
+    <p class="role" style="margin:2px 0 0">Co-founder &amp; team lead</p>
+    <p>A social initiative that helps children with disabilities overcome insecurity and build self-confidence.</p>
+    <ul>
+     <li>Built programs in public speaking, logical thinking, decision-making and negotiation</li>
+     <li>Led 20–25 volunteers, from planning meetings to running activities at SLBN 1 Denpasar</li>
+     <li>Presented the project to the Ministry of Health, the Ministry of Social Affairs and Ashoka</li>
+    </ul>
+    <div class="res"><span><b>100+</b>children with disabilities reached</span><span><b>1 of 126</b>projects picked by the Ministry of Education for Gelar Karya</span></div>
+   </div>
+   <div class="pics"><figure><img src="kr-stage.jpg" alt="Korumi team presenting on stage at the Gelar Karya exhibition" width="1000" height="657" loading="lazy"><figcaption>Presenting at the Gelar Karya exhibition</figcaption></figure><figure><img src="kr-group.jpg" alt="Korumi volunteers and participants at SLBN 1 Denpasar" width="1000" height="460" loading="lazy"><figcaption>Korumi session at SLBN 1 Denpasar</figcaption></figure></div>
+  </article>
+  <ul class="tl" style="margin-top:28px"><li><time>Apr–Oct 2023</time><div><strong>MC &amp; Content Creator</strong><span>Global Youth Conference on SDGs</span></div></li></ul>
  </div>
 </section>
 </main>
 
 <footer id="contact" class="band">
  <div class="wrap">
+  <figure class="site"><img src="site-visit.jpg" alt="Mirrabell in coveralls and hard hat on a site visit at a Pertamina fuel terminal" width="750" height="1000" loading="lazy"><figcaption>Site visit, Pertamina fuel terminal</figcaption></figure>
   <div>
    <h2>Let's talk engineering</h2>
    <p>I'm looking for a Summer 2027 internship in oil and gas, CCUS or renewable energy, in Canada or Indonesia, and I'm also open to any mechanical engineering role.</p>
-  </div>
   <div class="contact">
    <a href="mailto:mirrabell.hadiwijono@mail.utoronto.ca">mirrabell.hadiwijono@mail.utoronto.ca</a>
    <a href="https://www.linkedin.com/in/mirrabellfrederica">linkedin.com/in/mirrabellfrederica</a>
    <span>Toronto, Ontario · English, Indonesian</span>
+  </div>
   </div>
  </div>
  <div class="wrap fine">Mirrabell Frederica Hadiwijono · BASc Mechanical Engineering, University of Toronto, 2025–2029 · Indonesia Maju (Garuda) Scholar</div>
@@ -247,32 +312,33 @@ footer p{color:#c8d3ec;margin:12px 0 0;max-width:32em}
 <script>
 {
 const art={
-gear:`<figure><img src="gc-design.jpg" alt="Detailed CAD of the UT27 gear carrier with drivetrain gears" width="624" height="399"><figcaption>Detailed design with gears</figcaption></figure><figure><img src="gc-spaceclaim.jpg" alt="Space-claim model of the UT27 gear carrier envelope" width="544" height="442"><figcaption>Space-claim model</figcaption></figure>`,
+gear:`<figure class="wide"><img src="gc-design.jpg" alt="Detailed CAD of the UT27 gear carrier with drivetrain gears" width="624" height="399"><figcaption>Detailed design with gears</figcaption></figure><figure class="wide fea"><img src="gc-loads.jpg" alt="ANSYS pure-acceleration load case on the gear carrier with bolt pretension and gear forces" width="1276" height="577"><figcaption>ANSYS load case: pure acceleration, bolt pretension and gear forces</figcaption></figure><figure class="fea"><img src="gc-stress.jpg" alt="ANSYS stress contour on the gear carrier legs" width="561" height="337"><figcaption>Stress result on the carrier legs</figcaption></figure><figure><img src="gc-spaceclaim.jpg" alt="Space-claim model of the UT27 gear carrier envelope" width="544" height="442"><figcaption>Space-claim model</figcaption></figure>`,
+
 
 seal:`<figure><img src="cs-thermal.jpg" alt="ANSYS steady-state thermal result of the cement sheath, 35 to 120 °C" width="942" height="420"><figcaption>ANSYS steady-state thermal, 35–120 °C</figcaption></figure><figure><img src="cs-deform.jpg" alt="ANSYS static structural total deformation of the cement sheath, max 0.118 mm" width="863" height="420"><figcaption>ANSYS static structural, max deformation 0.118 mm</figcaption></figure>`,
 
 solar:`<figure><img src="aq-cad.jpg" alt="SolidWorks model of the AQUASWEEP control and pump housing" width="749" height="783"><figcaption>SolidWorks system layout</figcaption></figure><figure><img src="aq-proto.jpg" alt="AQUASWEEP working prototype on display at Pertamuda Seed and Scale" width="700" height="933"><figcaption>Working prototype on display</figcaption></figure><figure class="wide"><img src="aq-award.jpg" alt="Top 3 Pertamuda Energy Founder award ceremony, Energy Future subcategory" width="1200" height="800"><figcaption>Top 3 Pertamuda Energy Founder, Energy Future subcategory</figcaption></figure>`,
 
-lab:`<figure><img src="cd-amp.png" alt="Original thermophotonic amplitude image of a sample" width="160" height="135"><figcaption>Amplitude, original</figcaption></figure><figure><img src="cd-regions.png" alt="Amplitude map with separated regions" width="160" height="114"><figcaption>Amplitude, separated regions</figcaption></figure><figure><img src="cd-seg.png" alt="Machine-learning segmentation on the phase image" width="160" height="103"><figcaption>ML segmentation on phase</figcaption></figure>`
+lab:`<figure><img src="dn-phase.png" alt="Inverted phase image of a tooth sample after KAN processing" width="900" height="767"><figcaption>Phase, KAN inverted</figcaption></figure><figure><img src="dn-amp.png" alt="Normalized amplitude map of a tooth sample after KAN processing" width="378" height="280"><figcaption>Normalized amplitude</figcaption></figure><figure><img src="dn-rf.png" alt="Random forest segmentation into healthy, demineralized and strong demineralized regions" width="364" height="268"><figcaption>Random forest prediction</figcaption></figure><figure class="wide"><img src="dn-hist.png" alt="Histograms of normalized amplitude and phase by predicted class" width="827" height="291"><figcaption>Amplitude and phase distributions by predicted class</figcaption></figure>`
 };
 const CS={days:['7 days','14 days','28 days'],mix:[['T0 OPC control','#9aa6bf'],['T1 50:50','var(--coral)'],['T2 70:30','#2f4f8f'],['T3 30:70','#7d93c4']],v:[[16,20,18,17],[24,29,27,25],[30,35,33,32]],max:40,api:14};
 const sealx=`<div class="deep"><div class="chart"><h3>Every mix beats API Class G; T1 leads at 35 MPa</h3><p class="note">Compressive strength (MPa) by curing age, n ≥ 3 per mix</p><div class="legend">${CS.mix.map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}<span><i class="dash"></i>API Class G min ≈14</span></div><div class="bars"><div class="api" style="bottom:${CS.api/CS.max*100}%"></div>${CS.v.map((g,i)=>`<div class="grp">${g.map((v,j)=>`<div class="bar" style="height:${v/CS.max*100}%;background:${CS.mix[j][1]}"><b>${v}</b></div>`).join('')}<em>${CS.days[i]}</em></div>`).join('')}</div><div class="stats"><span><b>13% → 8%</b>porosity at 28 days, OPC vs T1</span><span><b>5.5% → 3.0%</b>water absorption, OPC vs T1</span><span><b>10 × 10⁻⁶/°C</b>CTE unchanged across all mixes</span></div></div><figure class="sem"><img src="cs-sem.jpg" alt="SEM micrographs of four cement mixes before and after 28-day healing" width="1400" height="933"><figcaption>SEM before and after 28-day water immersion: CaCO₃ and C–S–H products bridge the cracks in the ESP:RHA mixes, while the OPC control shows only partial filling.</figcaption></figure></div>`;
 const F=(t,steps)=>`<div class="flow"><h4>${t}</h4><ol>${steps.map(([h,d])=>`<li><b>${h}</b><span>${d}</span></li>`).join('')}</ol></div>`;
 const cadx=`<div class="deep one"><div><h3>From raw thermal images to a labelled tooth map</h3><p class="note">Two-stage segmentation pipeline in Python, CADIPT Lab</p></div>${F('Step 1 · Initial classification (pseudo-labels)',[['Input','Original and KAN amplitude & phase, tooth mask'],['Normalize','Amplitude to 0–1, phase normalized and inverted, background removed'],['Combined score','Score = 0.6A + 0.4P'],['Spatial weighting','Enamel/lesion zone ×1.15, healthy ×0.85'],['Fixed thresholds','q75 and q93 from before-KAN, reused after KAN'],['Pseudo-labels','Background, root, demineralized, strong demineralized']])}${F('Step 2 · Random forest segmentation',[['Input','Pseudo-labels, normalized amplitude & phase, mask'],['17 features / pixel','Amplitude, phase, local mean/std 3×3 & 7×7, gradients, x–y, mask flag'],['Train','300 trees, max depth 18, on the pseudo-labels'],['Predict','Every pixel re-evaluated from learned patterns'],['Post-process','Background masked, 3×3 median filter'],['Output','Healthy, demineralized, strong demineralized']])}</div>`;
 const P=[
-{a:'gear',t:'Formula SAE · University of Toronto Formula Racing',h:'UT27 Formula SAE: gear carrier and suspension uprights',r:'Suspension & Mechanical (Drivetrain) subteams',p:'The gear carrier holds the drivetrain gears in alignment inside a tight envelope set by the suspension and chassis. I own its design for the 2027 car and also work on the suspension uprights.',b:['Completed the space-claim model reserving the gear carrier envelope in the UT27 assembly in CATIA / 3DEXPERIENCE','Comparing carrier configurations on manufacturability, stiffness, weight and ease of assembly with drivetrain and suspension teammates','Ran bolt calculations to size and check the fasteners holding the gear carrier assembly together','Modelled and modified suspension components, including the uprights, in SolidWorks and checked chassis fit in cross-team design reviews'],res:[['Space claim','done, in UT27 assembly'],['Final design','in progress']],k:['CATIA / 3DEXPERIENCE','SolidWorks','Space claim','Bolted joint calculations','Design for manufacturing','Design reviews']},
+{a:'gear',t:'Formula SAE · University of Toronto Formula Racing',h:'UT27 Formula SAE: gear carrier and suspension uprights',r:'Suspension & Mechanical (Drivetrain) subteams',p:'The gear carrier holds the drivetrain gears in alignment inside a tight envelope set by the suspension and chassis. I own its design for the 2027 car and also work on the suspension uprights.',b:['Completed the space-claim model reserving the gear carrier envelope in the UT27 assembly in CATIA / 3DEXPERIENCE','Comparing carrier configurations on manufacturability, stiffness, weight and ease of assembly with drivetrain and suspension teammates','Ran bolt calculations to size and check the fasteners holding the gear carrier assembly together','Ran ANSYS static structural FEA on the carrier for a pure-acceleration load case: 3,113 N bolt pretension, 2,153.6 N remote force, and 300 N / 700 N stage 1 and stage 2 gear loads','Modelled and modified suspension components, including the uprights, in SolidWorks and checked chassis fit in cross-team design reviews'],res:[['3,113 N','bolt pretension in FEA'],['700 N','stage 2 gear load checked'],['Final design','in progress']],k:['CATIA / 3DEXPERIENCE','SolidWorks','ANSYS static structural','Space claim','Bolted joint calculations','Design for manufacturing','Design reviews']},
+{a:'solar',t:'Renewables · Pertamuda Seed & Scale 2026, PT Pertamina',h:'AQUASWEEP: off-grid solar sludge siphoning',r:'Co-founder & team lead · hardware build',p:'Shrimp farmers in Indonesia siphon pond sludge by hand every day. AQUASWEEP replaces that with a solar-powered pump, sweeper and valve system built for rural ponds.',hw:[['Sweep','Submersible pump drives a jet-arm sweeper that pushes sludge to a central drain'],['Flush','Motorized ball valve opens the discharge line to clear concentrated sludge'],['Control','Sensorless trial-open logic times the valve, with no in-pond sludge sensor'],['Power','Sized to run on a stand-alone solar supply']],b:['Built and wired a working two-level prototype: pond section with pump and sweeper on top, valve, actuator and electronics below','Integrated the pump, motorized discharge valve and controller, then tested the full sweep-and-flush cycle for the Pertamuda showcase','Engineered the sensorless trial-open control strategy, cutting hardware and power draw for off-grid operation','Laid out the full system, including pipe routing and component placement, in SolidWorks before building'],res:[['Top 3','Energy Founder, Pertamuda Seed & Scale 2026'],['IDR 50M','seed funding secured'],['Working','prototype built and demonstrated']],k:['Prototyping','Pump & valve integration','Wiring','Piping layout','Control logic','Off-grid solar','SolidWorks','Team leadership']},
 {a:'seal',t:'CCUS · National finalist, PETROLIDA 2026 (SPE ITS)',h:'Carbon-Seal: self-healing cement for CCUS wellbores',r:'Thermo-structural analysis lead',p:'Carbon capture and storage only works if CO₂ stays underground. Microcracks in the cement sheath around the casing are a main leak path, so we co-developed a self-healing cement made from waste-derived material.',b:['Used an ANSYS thermo-structural model of the cement sheath under downhole conditions: 35–120 °C, 20 MPa injection pressure, 30 MPa confining stress','Identified from the results where cracking initiates in the sheath','Correlated the simulated crack zones with healing seen under microscopy, linking FEA to lab results','Compared four waste-derived ESP:RHA formulations against an OPC control on strength, porosity and thermal properties'],res:[['35 MPa','best mix at 28 days, +17% vs OPC'],['2.5×','API Class G minimum (≈14 MPa)'],['Top 10','national finalist, PETROLIDA 2026']],x:1,k:['ANSYS Mechanical','Steady-state thermal','Static structural FEA','Wellbore stability','SEM interpretation','Technical writing']},
-{a:'solar',t:'Renewables · Pertamuda Seed & Scale 2026, PT Pertamina',h:'AQUASWEEP: off-grid solar sludge siphoning',r:'Co-founder & team lead',p:'Shrimp farmers in Indonesia siphon pond sludge by hand every day. AQUASWEEP electrifies that task with a stand-alone solar system built for rural ponds.',b:['Engineered a sensorless trial-open control strategy that removes the in-pond sludge sensor','Cut hardware and power needs so the system can run on stand-alone solar','Modelled the system layout in SolidWorks and built a working prototype for the Pertamuda showcase','Pitched to Pertamina judges in the Energy Future subcategory'],res:[['Top 3','Energy Founder, Pertamuda Seed & Scale 2026'],['IDR 50M','seed funding secured']],k:['SolidWorks','Prototyping','Off-grid solar design','Control strategy','Power budgeting','Pitching','Team leadership']},
 {a:'lab',t:'Research · CADIPT, UofT MIE · May–Aug 2026',h:'Thermophotonic imaging data and ML classification',r:'Undergraduate research assistant, Center for Advanced Diffusion-Wave and Photoacoustic Technologies (CADIPT), supervised by Prof. Andreas Mandelis',p:'Thermophotonic lock-in imaging reads how tooth tissue responds to modulated light and heat, which can reveal early demineralization. I worked on the data side: turning raw amplitude and phase images into labelled maps of healthy and demineralized regions.',b:['Processed imaging data in Python: normalization, tooth-mask background removal, phase and amplitude extraction','Helped build a two-stage pipeline: rule-based pseudo-labels from a weighted amplitude–phase score, then a random forest that segments every pixel','Applied the same fixed thresholds before and after KAN processing to compare imaging effectiveness across datasets','Worked with graduate researchers to refine imaging and signal-processing protocols'],res:[['17','features per pixel'],['300-tree','random forest, depth 18'],['4','output classes']],x:2,k:['Python','Image segmentation','Lock-in phase & amplitude','Signal processing','Machine learning','Data analysis']}
 ];
-document.getElementById('projects').innerHTML=P.map(x=>`<article class="proj"><div class="art${x.a==='gear'?' pair col':''}${x.a==='seal'?' pair col':''}${x.a==='solar'?' pair even':''}${x.a==='lab'?' pair three':''}">${art[x.a]}</div><div><p class="tag">${x.t}</p><h3>${x.h}</h3><p class="role">${x.r}</p><p style="margin:6px 0 0">${x.p}</p><ul>${x.b.map(b=>`<li>${b}</li>`).join('')}</ul><div class="res">${x.res.map(([v,l])=>`<span><b>${v}</b>${l}</span>`).join('')}</div><div class="sk2">${x.k.map(s=>`<span>${s}</span>`).join('')}</div></div>${x.x===1?sealx:x.x===2?cadx:''}</article>`).join('');
+document.getElementById('projects').innerHTML=P.map(x=>`<article class="proj"><div class="art${x.a==='gear'?' pair quad':''}${x.a==='seal'?' pair col':''}${x.a==='solar'?' pair even':''}${x.a==='lab'?' pair three':''}">${art[x.a]}</div><div><p class="tag">${x.t}</p><h3>${x.h}</h3><p class="role">${x.r}</p><p style="margin:6px 0 0">${x.p}</p>${x.hw?`<ol class="hw">${x.hw.map(([h,d])=>`<li><b>${h}</b><span>${d}</span></li>`).join('')}</ol>`:''}<ul>${x.b.map(b=>`<li>${b}</li>`).join('')}</ul><div class="res">${x.res.map(([v,l])=>`<span><b>${v}</b>${l}</span>`).join('')}</div><div class="sk2">${x.k.map(s=>`<span>${s}</span>`).join('')}</div></div>${x.x===1?sealx:x.x===2?cadx:''}</article>`).join('');
 const M=[
-['Gold Medal & Semi Grand Award, ISIF 2024','Biofuel pellets from diaper waste and rice husk','Led the group and ran lab tests on pellet quality, calorific value and environmental impact.','Nov 2024'],
-['Gold Medal, IYIA 2024','Biosorbent filter cartridge','Shrimp-shell and rice-husk filter that removes toxic metals from laundry wastewater, tested in my local community.','Aug 2024'],
-['Most Sustainable Research Project, HKUST 2024','Deep Green: AI to detect greenwashing','Designed the workflow and lab-tested a prototype that flags corporate greenwashing with 93% accuracy.','Jul 2024'],
-['George Brown College · Grade 10/10','Compressed-air pneumatic engine','Milled, drilled and fitted a working engine from technical drawings, with dimensional checks throughout.','Mar 2026']
+['Gold Medal & Semi Grand Award, ISIF 2024','Biofuel pellets from diaper waste and rice husk','Led the group and ran lab tests on pellet quality, calorific value and environmental impact. The best pellet reached 46.94% fixed carbon, over three times the SNI 8021:2014 minimum of 14%.','Nov 2024',[['rp-biofuel.png','Bar chart of fixed carbon for four biofuel pellet types against the SNI 8021:2014 minimum','center','contain']]],
+['Gold Medal, IYIA 2024','ZeOs Clean biosorbent filter cartridge','Chitosan from shrimp shells and zeolite from rice husks, packed into a filter that removes Pb, Cd and phosphate from household laundry wastewater. Tested in my local community.','Aug 2024',[['rp-zeos.jpg','ZeOs Clean biosorbent pouch and filter cartridge','center 50%'],['rp-iyia.jpg','Team with IYIA 2024 gold medals and certificates','center 62%']]],
+['Most Sustainable Research Project, HKUST 2024','Deep Green: AI to detect greenwashing','Designed the workflow and lab-tested a prototype that flags corporate greenwashing with 93% accuracy.','Jul 2024',[['rp-hkust.jpg','Award on stage at the HKUST summer program','center 40%']]],
+['George Brown College · Grade 10/10','Compressed-air pneumatic engine','Milled, drilled and fitted a working engine from technical drawings, with dimensional checks throughout.','Mar 2026',[['rp-engine.jpg','Machined aluminium pneumatic engine on the workshop bench','center 62%']]]
 ];
-document.getElementById('more').innerHTML=M.map(([t,h,p,d])=>`<div class="card"><p class="tag">${t}</p><h3>${h}</h3><p>${p}</p><time>${d}</time></div>`).join('');
+document.getElementById('more').innerHTML=M.map(([t,h,p,d,ims])=>`<div class="card"><div class="phs n${ims.length}">${ims.map(([src,alt,pos,fit])=>`<img src="${src}" alt="${alt}" style="object-position:${pos};object-fit:${fit||'cover'}" loading="lazy">`).join('')}</div><p class="tag">${t}</p><h3>${h}</h3><p>${p}</p><time>${d}</time></div>`).join('');
 const T=[
 ['2025–now','Suspension & Drivetrain Team Member','University of Toronto Formula Racing, UT27','utfr'],
 ['2026–now','Co-VP Conference','Sustainable Engineers Association, UofT','sea'],
